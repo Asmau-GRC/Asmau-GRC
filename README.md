@@ -3,7 +3,7 @@
 
 I'm a Regulatory Affairs Specialist based in England, United Kingdom, with a background in Biomedical Science, Public Health and medicines regulation. I am passionate about healthcare, governance, policy and organisational resilience. I am currently expanding my expertise into Governance, Risk and Compliance (GRC), with a particular interest information security.
 
-## 🌱 What I'm Currently Learning
+##  What I'm Currently Learning
 
 - Governance, Risk and Compliance (GRC)
 - Cybersecurity and information security fundamentals
@@ -14,7 +14,7 @@ I'm a Regulatory Affairs Specialist based in England, United Kingdom, with a bac
 - Data protection and privacy
 - Business continuity and organisational resilience
 
-## 🛠️ My Skills and Tools
+##  My Skills and Tools
 
 **Professional Skills**
 
@@ -36,7 +36,7 @@ I'm a Regulatory Affairs Specialist based in England, United Kingdom, with a bac
 - Appian
 - SAP BusinessObjects
 
-## 🎯 My Goals
+##  My Goals
 
 My goal is to become a GRC Analyst, leveraging my background in regulatory affairs while developing expertise in cybersecurity governance, information security and risk management.
 
@@ -44,11 +44,11 @@ I am particularly interested in the intersection of policy, technology, governan
 
 I am excited to apply my experience across diverse industries, explore new challenges and contribute to building resilient organisations in an increasingly digital world.
 
-## ✨ Fun Fact About Me
+##  Fun Fact About Me
 
 Outside of my professional interests, I enjoy organising and overseeing events. From bringing people together to coordinating activities and managing the finer details, I love turning ideas into meaningful experiences.
 
-## 📫 Let's Connect!
+##  Let's Connect!
 
 - **Location:** England, United Kingdom
 - **LinkedIn:** [Connect with me](https://www.linkedin.com/in/asmau-aremu-2a8771377/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3B95ab1o0oQRqgdiWubJIxpw%3D%3D)
